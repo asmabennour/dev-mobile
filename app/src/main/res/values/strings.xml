@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ESB-2025</string>
+    <string name="log_f1msg">Bienvenue sur Esprit</string>
+    <string name="log_f2msg">Connectez-vous à votre compte</string>
+    <string name="log_username">Nom d'utilisateur</string>
+    <string name="pwd">****************</string>
+    <string name="log_pwd">Mot de passe oublié ?</string>
+    <string name="log_cnx">Se connecter </string>
+</resources>
